@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots">
+    <title>Main Page</title>
+    <link href="https://fonts.googleapis.com/css?family=Baloo+Bhai&display=swap" rel="stylesheet">
+</head>
+<style>
+    body {
+        font-family: 'Baloo Bhai', cursive;
+        margin: 0px;
+        padding: 0px;
+    }
+
+    .cl {
+        padding: 10px;
+        background-image: url(banner.jpg);
+        background-repeat: no-repeat;
+        background-size: 100%;
+    }
+
+    .head {
+        font-size: 40px;
+        font-family: 'Baloo Bhai', cursive;
+        color: aliceblue;
+
+    }
+
+    .left {
+        display: inline-block;
+        position: absolute;
+        left: 10px;
+        top: 7px;
+    }
+
+    .left img {
+        width: 120px;
+        height: 120px;
+
+    }
+
+    .right {
+        display: inline-block;
+        position: absolute;
+        right: 10px;
+        top: 7px;
+    }
+
+    .right img {
+        width: 120px;
+        height: 120px;
+
+    }
+
+    .mid {
+        margin: 20px auto;
+        width: 500px;
+        text-align: center;
+    }
+
+
+    .nodec {
+        text-decoration: none;
+        color: white;
+    }
+
+    .dec {
+        border: solid 3px wheat;
+        background-color: rgb(61, 69, 79);
+    }
+
+    .container {
+        border: 2px solid black;
+    }
+
+
+    .box {
+        display: inline-block;
+        width: auto;
+        height: auto;
+        margin: 2px;
+    }
+
+    #box3 {
+        position: fixed;
+        bottom: 3px;
+    }
+
+
+    #box1 {
+        position: sticky;
+        top: 3px;
+        float: right;
+    }
+
+
+    .feature {
+        background: rgba(240, 230, 140, 0.816);
+        padding: 25px;
+        border-radius: 10px;
+        box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+        margin-bottom: 30px;
+        transition: box-shadow 0.3s ease, transform 0.3s ease;
+    }
+
+    .feature:hover {
+        box-shadow: 0 12px 24px rgba(0, 0, 0, 0.2);
+        transform: translateY(-5px);
+    }
+
+    .feature h3 {
+        font-size: 20px;
+        margin: 0 0 15px;
+        color: #a44040;
+    }
+
+    .feature p {
+        margin: 0;
+
+    }
+
+    .champak1 {
+        background-color: rgb(173 251 160 / 54%);
+    }
+
+    .champak2 {
+        background-color: rgba(218, 168, 228, 0.564);
+    }
+
+    .champak3 {
+        background-color: rgb(90 164 255 / 54%);
+    }
+
+    h2 {
+        font-size: 30px;
+        padding-left: 30px;
+    }
+
+    .champak4 {
+        background-color: rgba(255, 151, 90, 0.54);
+    }
+
+    .tuglak {
+        text-decoration: none;
+    }
+</style>
+
+<body>
+
+    <!--This is the head -->
+    <div class="left">
+        <img src="ok.jpg" alt="">
+    </div>
+    <div class=" right">
+        <img src="ok.jpg" alt="">
+    </div>
+    <div class="cl">
+        <div class="mid">
+            <h1 class="head">DISASTER RESPONSE</h1>
+        </div>
+    </div>
+    <hr>
+
+    <!-- From here beins the Body  -->
+    <div class="container">
+
+
+        <div class="box" id="box1"><button class="dec"><a href="about.html" class="nodec">
+                    <p>About Us</p>
+                </a></button>
+        </div>
+        <div class="box" id="box3"><button class="dec"><a href="" class="nodec">
+                    <p>TOP &#x2191;
+                </a></button>
+        </div>
+
+
+        <div class="champak1">
+            <!-- Coordination Platforms -->
+            <div id="coordination-platforms" class="section">
+                <div class="content">
+                    <h2>Emergency Services</h2>
+                    <div class="feature">
+                        <h3><a href="https://www.ndma.gov.in/Response/Emergency-Operations-Center" target="_blank"
+                                class="tuglak">Official Government Website</a></h3>
+                        This link takes you to emergency operation center for each state
+
+                    </div>
+                    <div class="feature">
+                        <h3><a href="https://www.ndma.gov.in/alert-hub/Alert" target="_blank" class="tuglak">Forecast
+                                Alert's</a>
+                        </h3>
+                        This link takes you to Real time forecast alerts <br>
+                        You will see symbols of different natural calamities. click to see affected areas across India,
+                        offering real-time disaster impact updates nationwide.
+                    </div>
+                </div>
+            </div>
+        </div>
+        <br>
+        <hr>
+        <br>
+        <div class="champak2">
+            <!-- Coordination Platforms -->
+            <div id="coordination-platforms" class="section">
+                <div class="content">
+                    <h2>Apps providing real-time updates</h2>
+                    <div class="feature">
+                        <h3><a href="https://play.google.com/store/apps/details?id=com.handmark.expressweather&hl=en" target="_blank" class="tuglak">Weather: Forecast & Radar</a></h3>
+                        This app delivers live weather forecasts for natural calamities around the globe, offering real-time updates and alerts for comprehensive disaster monitoring.
+                    </div>
+                    <div class="feature">
+                        <h3><a href="https://play.google.com/store/apps/details?id=disasterAlert.PDC&hl=en_US" target="_blank" class="tuglak">Disaster Alert</a></h3>
+                        Disaster Alert, a app that provides real-time disaster updates worldwide, ensuring safety with instant notifications, global coverage, and customizable alerts.
+                    </div>
+                </div>
+            </div>
+        </div>
+        <br>
+        <hr>
+        <br>
+        <div class="champak3">
+            <!-- Coordination Platforms -->
+            <div id="coordination-platforms" class="section">
+                <div class="content">
+                    <h2> Preparations for disasters</h2>
+                    <div class="feature">
+                        <h3>Tools</h3>
+                        <ul>
+                            <li>First aid kit</li>
+                            <li>Torch</li>
+                            <li>ladder/Rope</li>
+                            <li>Life saving drug's</li>
+                        </ul>
+                    </div>
+                    <div class="feature">
+                        <h3>Emergency Numbers</h3>
+                        <ul>
+                            <li>Police contact number:- 100</li>
+                            <li>Fire-Brigade contact number:- 101</li>
+                            <li>Ambulance contact number:- 102</li>
+                            <li>Emergency contact number:- 112</li>
+                            <li>NDRF contact number:- 97110 77372 </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <br>
+        <hr>
+        <br>
+
+        <div class="champak4">
+            <!-- Coordination Platforms -->
+            <div id="Awareness" class="section">
+                <div class="content">
+                    <h2>Awareness</h2>
+                    <div class="feature">
+                        <h3><a href="https://www.ndrf.gov.in/disaster-awareness" target="_blank" class="tuglak">Disaster Awareness</a></h3>
+                        Click the link to access a website listing various natural calamities. Choose a calamity to
+                        watch a YouTube video explaining preventive measures to take during such events.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</body>
+
+</html>
